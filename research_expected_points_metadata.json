@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-16T15:00:00Z",
+  "observations": 9950,
+  "players": 683,
+  "horizons": [
+    1,
+    4,
+    6
+  ],
+  "calendar_status": "calendar_not_versioned",
+  "prior_weight": 4.0
+}

@@ -1,0 +1,71 @@
+{
+  "data_sha256": "df8f7ffad32cd1a1a1f64c994c318d7a3d710e34725765cb58a1666b70b52dc4",
+  "data_rows": 683,
+  "position_counts": {
+    "MID": 303,
+    "DEF": 223,
+    "FWD": 80,
+    "GKP": 77
+  },
+  "short_history": 8,
+  "methods": [
+    "original",
+    "position_z",
+    "percentile_position"
+  ],
+  "budgets": [
+    1000,
+    1200,
+    1500
+  ],
+  "groups": {
+    "A_minutes": [
+      "minutes_last"
+    ],
+    "B_points_history": [
+      "points_per_cost",
+      "total_points_last"
+    ],
+    "C_ict": [
+      "ict_index",
+      "ict_last"
+    ],
+    "D_offensive_threat": [
+      "xGI_last"
+    ],
+    "E_fdr": [
+      "fdr_next_6"
+    ],
+    "F_defence": [
+      "goals_conceded_per_90",
+      "clean_sheets_per_90",
+      "saves_per_90",
+      "defensive_contribution_per_90"
+    ]
+  },
+  "states": [
+    "complete",
+    "A_minutes",
+    "B_points_history",
+    "C_ict",
+    "D_offensive_threat",
+    "E_fdr",
+    "F_defence",
+    "ABC_joint"
+  ],
+  "rows_written": 72,
+  "factor_order": [
+    "points_per_cost",
+    "ict_index",
+    "minutes_last",
+    "total_points_last",
+    "ict_last",
+    "goals_conceded_per_90",
+    "xGI_last",
+    "saves_per_90",
+    "clean_sheets_per_90",
+    "defensive_contribution_per_90",
+    "fdr_next_6",
+    "total_points_last_per_xGI_last"
+  ]
+}
