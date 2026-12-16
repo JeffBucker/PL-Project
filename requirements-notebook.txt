@@ -1,0 +1,3 @@
+-r requirements-tests.txt
+pyarrow>=18
+notebook>=7

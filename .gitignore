@@ -1,0 +1,11 @@
+# Local cache and audit outputs (never commit transient API payloads)
+.fpl_cache/
+df_players_audit.parquet
+df_transfers_recent.parquet
+df_players_excluded.csv
+
+# Python / Jupyter transient files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
